@@ -1,0 +1,8 @@
+{
+  "schema": "wardrobe_bridge.config",
+  "schema_version": 1,
+  "export_name": "swatch",
+  "materials": [
+    {"source": "Striped cotton", "target": "StripedCotton", "require": ["base_color"]}
+  ]
+}

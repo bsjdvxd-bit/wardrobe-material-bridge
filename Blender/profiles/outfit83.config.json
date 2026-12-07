@@ -1,0 +1,42 @@
+{
+  "schema": "wardrobe_bridge.config",
+  "schema_version": 1,
+  "_comment": "Outfit 83 (Summer.blend). Print region is the owner-supplied rect: 1024x512 px at (1600,1472), top-left origin, on the 4096 atlas. Sheen numbers are starting values that have NOT been judged in Unity yet; tune them on the generated material and copy the result back here.",
+  "export_name": "outfit83",
+  "render_target": "EEVEE",
+  "defaults": { "shader_profile": "textile_print", "compression": "hq", "aniso_level": 16, "unbaked_policy": "report" },
+  "materials": [
+    {
+      "source": "83｜短袖棉布",
+      "target": "Outfit83_Cotton",
+      "shader_profile": "textile_print",
+      "alpha": "opaque",
+      "double_sided": "auto",
+      "require": ["base_color", "roughness"],
+      "prints": [
+        {
+          "name": "rose_print",
+          "atlas": "base_color",
+          "pixel_rect": { "x": 1600, "y": 1472, "width": 1024, "height": 512, "origin": "top_left" },
+          "ink_mask": { "source": "auto", "low": 0.04, "high": 0.0 },
+          "sheen": { "strength": "authored", "tint": 1.0, "smoothness_scale": 0.7, "smoothness_max": 0.55, "diffuse_keep": 0.6 }
+        }
+      ]
+    },
+    {
+      "_comment": "Same print baked into a plain Unity Standard material, for A/B review without the bundled shader.",
+      "source": "83｜短袖棉布",
+      "target": "Outfit83_Cotton_Standard",
+      "shader_profile": "standard",
+      "alpha": "opaque",
+      "prints": [
+        {
+          "name": "rose_print",
+          "pixel_rect": { "x": 1600, "y": 1472, "width": 1024, "height": 512, "origin": "top_left" },
+          "ink_mask": { "source": "auto" },
+          "sheen": { "strength": "authored", "smoothness_scale": 0.7, "smoothness_max": 0.55 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+ "blender_version": "5.2.1 LTS",
+ "export_name": "swatch",
+ "fur": {
+  "parts": [],
+  "required": false,
+  "status": "absent",
+  "systems": []
+ },
+ "issues": [
+  {
+   "code": "double_sided_standard",
+   "message": "The source renders double-sided but Unity Standard culls back faces; use shader_profile textile_print for double-sided cloth.",
+   "scope": "material:StripedCotton",
+   "severity": "warning"
+  }
+ ],
+ "materials": [
+  {
+   "alpha_cutoff": 0.5,
+   "alpha_mode": "opaque",
+   "base_color": "textures/StripedCotton/base_color.png",
+   "base_color_factor": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bindings": [],
+   "double_sided": true,
+   "graph_status": "ok",
+   "keywords": [],
+   "metallic_factor": 0.0,
+   "metallic_smoothness": "",
+   "normal": "",
+   "normal_strength": 1.0,
+   "opacity": "",
+   "prints": [],
+   "reflections": true,
+   "set_floats": [],
+   "shader_profile": "standard",
+   "slots": [
+    {
+     "approximate": false,
+     "bump_distance": 0.0,
+     "candidates": [],
+     "channel": "RGB",
+     "constant": [],
+     "extension": "REPEAT",
+     "height": 64,
+     "image_name": "stripes.png",
+     "kind": "image",
+     "lut": [],
+     "missing": [],
+     "origin": "graph",
+     "role": "base_color",
+     "strength": 1.0,
+     "texture": "textures/StripedCotton/base_color.png",
+     "usage": "",
+     "uv_map": "",
+     "width": 64
+    },
+    {
+     "approximate": false,
+     "bump_distance": 0.0,
+     "candidates": [],
+     "channel": "",
+     "constant": [
+      0.0
+     ],
+     "extension": "REPEAT",
+     "image_name": "",
+     "kind": "constant",
+     "lut": [],
+     "missing": [],
+     "origin": "graph",
+     "role": "metallic",
+     "strength": 1.0,
+     "texture": "",
+     "usage": "",
+     "uv_map": ""
+    },
+    {
+     "approximate": false,
+     "bump_distance": 0.0,
+     "candidates": [],
+     "channel": "",
+     "constant": [
+      0.68
+     ],
+     "extension": "REPEAT",
+     "image_name": "",
+     "kind": "constant",
+     "lut": [],
+     "missing": [],
+     "origin": "graph",
+     "role": "roughness",
+     "strength": 1.0,
+     "texture": "",
+     "usage": "",
+     "uv_map": ""
+    },
+    {
+     "approximate": false,
+     "bump_distance": 0.0,
+     "candidates": [],
+     "channel": "",
+     "constant": [
+      1.0
+     ],
+     "extension": "REPEAT",
+     "image_name": "",
+     "kind": "constant",
+     "lut": [],
+     "missing": [],
+     "origin": "graph",
+     "role": "alpha",
+     "strength": 1.0,
+     "texture": "",
+     "usage": "",
+     "uv_map": ""
+    },
+    {
+     "approximate": false,
+     "bump_distance": 0.0,
+     "candidates": [],
+     "channel": "",
+     "constant": [],
+     "extension": "REPEAT",
+     "image_name": "",
+     "kind": "none",
+     "lut": [],
+     "missing": [],
+     "origin": "graph",
+     "role": "normal",
+     "strength": 1.0,
+     "texture": "",
+     "usage": "",
+     "uv_map": ""
+    },
+    {
+     "approximate": false,
+     "bump_distance": 0.0,
+     "candidates": [],
+     "channel": "",
+     "constant": [],
+     "extension": "REPEAT",
+     "image_name": "",
+     "kind": "none",
+     "lut": [],
+     "missing": [],
+     "origin": "graph",
+     "role": "height",
+     "strength": 1.0,
+     "texture": "",
+     "usage": "",
+     "uv_map": ""
+    }
+   ],
+   "smoothness_factor": 0.32,
+   "source": "Striped cotton",
+   "specular_highlights": true,
+   "target": "StripedCotton",
+   "template_material": ""
+  }
+ ],
+ "schema": "wardrobe_bridge.manifest",
+ "schema_version": 1,
+ "source_blend": "public-swatch.blend",
+ "status": "warnings",
+ "textures": [
+  {
+   "aniso_level": 8,
+   "bit_depth": 8,
+   "bytes": 315,
+   "channels": 3,
+   "compression": "hq",
+   "format": "png",
+   "hash_kind": "file",
+   "height": 64,
+   "intent": "color_srgb",
+   "max_size": 0,
+   "path": "textures/StripedCotton/base_color.png",
+   "sha256": "65e64de07aab68f3adf1e341d4ffdf2c87a78974a74f4823164ae9e7c9e034a2",
+   "source_colorspace": "sRGB",
+   "source_kind": "packed",
+   "source_name": "stripes.png",
+   "unity_import": true,
+   "width": 64,
+   "wrap": "repeat"
+  }
+ ],
+ "tool_version": "1.0.0"
+}
